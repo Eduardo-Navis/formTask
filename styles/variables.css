@@ -1,0 +1,34 @@
+
+:root {
+    /* --- PALETA DE CORES --- */
+    --bg-color: #121212;          
+    --bg-secondary: #1a1a1a;     
+    
+    --text-color: #fff;           
+    
+    /* Cores da Marca Task Force */
+    --primary-green: #198b46;     
+    --hover-green: #116132;       
+    
+    
+    --font-main: 'Poppins', sans-serif;
+
+    /* PALETA DE CORES DA LANDING PAGE */
+    --bg-black: #000000;       /* Preto absoluto */
+    --bg-dark: #121212;        /* Cinza muito escuro */
+    --bg-card: #161616;        /* Fundo dos Cards */
+    
+    --text-muted: #b3b3b3;     /* Texto cinza claro */
+    --text-dim: #909090;       /* Texto cinza escuro */
+    
+    --border-color: #333333;   /* Bordas padrão */
+    --border-subtle: #222222;  /* Bordas sutis */
+    
+    --glass-bg: rgba(255, 255, 255, 0.05);     /* Fundo vidro */
+    --glass-border: rgba(255, 255, 255, 0.1);  /* Borda vidro */
+    
+    --shadow-green: rgba(0, 255, 0, 0.2);      /* Sombra verde padrão */
+
+    --red-x: #ff0000;             /* Vermelho para alertas */
+}
+
